@@ -1,10 +1,10 @@
 {
   "last_check": "2026-03-25",
   "status": "updated",
-  "data_through": "2026-11-25",
-  "last_run": "2026-11-28T01:46:39.364753",
-  "last_update": "2026-11-28",
-  "new_dates_added": 0,
-  "total_dates": 1444,
-  "last_retrain": "2026-11-28"
+  "data_through": "2026-11-26",
+  "last_run": "2026-11-29T00:10:22.201304",
+  "last_update": "2026-11-29",
+  "new_dates_added": 1,
+  "total_dates": 1445,
+  "last_retrain": "2026-11-29"
 }
